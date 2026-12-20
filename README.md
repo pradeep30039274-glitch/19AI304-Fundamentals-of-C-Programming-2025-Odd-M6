@@ -34,6 +34,8 @@ To develop a C program using the static storage class in a function with a param
   Stop
 # Program:
 # Output:
+<img width="1307" height="507" alt="Screenshot 2026-12-12 214054" src="https://github.com/user-attachments/assets/54fd20b6-cb55-4f46-a851-bb81415ea241" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -80,6 +82,8 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 # Program:
 # Output:
+<img width="1391" height="862" alt="Screenshot 2026-12-12 214237" src="https://github.com/user-attachments/assets/507c355a-fe2d-4f82-bc19-9a8a0a54d3f0" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -124,6 +128,8 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 # Program:
 # Output:
+<img width="1422" height="681" alt="Screenshot 2026-12-12 214426" src="https://github.com/user-attachments/assets/634b12bc-132e-4026-be79-d700b272e85c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -167,6 +173,8 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 # Program:
 # Output:
+<img width="1375" height="825" alt="Screenshot 2026-12-12 214534" src="https://github.com/user-attachments/assets/404c241c-786e-4f60-8f57-9e2423fe3987" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -203,6 +211,8 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 # Program:
 # Output:
+<img width="1317" height="586" alt="Screenshot 2026-12-12 214622" src="https://github.com/user-attachments/assets/b3808c09-0adf-459a-a24c-d2d8e38467f4" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
